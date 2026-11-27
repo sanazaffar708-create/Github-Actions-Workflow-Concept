@@ -2,6 +2,7 @@ name: Sana
 on:
   push:
       branches: [ main ]
+
 jobs:
   demo:
       runs-on: ubuntu-latest
